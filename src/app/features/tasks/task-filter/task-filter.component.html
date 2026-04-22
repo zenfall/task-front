@@ -1,0 +1,22 @@
+<div class="row mb-3">
+  <div class="col-md-3">
+    <select class="form-control" [(ngModel)]="status" (ngModelChange)="onFilterChange()">
+      <option value="">Tous statuts</option>
+      <option value="TODO">À faire</option>
+      <option value="IN_PROGRESS">En cours</option>
+      <option value="DONE">Terminé</option>
+    </select>
+  </div>
+  <div class="col-md-3">
+    <select class="form-control" [(ngModel)]="priority" (ngModelChange)="onFilterChange()">
+      <option value="">Toutes priorités</option>
+      <option value="LOW">Basse</option>
+      <option value="MEDIUM">Moyenne</option>
+      <option value="HIGH">Haute</option>
+    </select>
+  </div>
+  <div class="col-md-4">
+    <input type="text" class="form-control" placeholder="Rechercher..." [(ngModel)]="search" 
+(ngModelChange)="onFilterChange()">
+  </div>
+</div>
